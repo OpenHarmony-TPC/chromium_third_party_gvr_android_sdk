@@ -1,7 +1,7 @@
 [
     {
         "Name": "chromium_third_party_gvr_android_sdk",                   # 上游开源软件名全称
-        "License": "MPL-2.0","Google"         # 上游开源软件中包含的许可证信息
+        "License": "MPL-2.0"         # 上游开源软件中包含的许可证信息
         "License File": "LICENSE",       # 许可证所在文件路径
         "Version Number": "233e7fe922a543e0bc55382d64cacd047307d0e7",
         "Upstream URL": "https://chromium.googlesource.com/external/github.com/googlevr/gvr-android-sdk.git@233e7fe922a543e0bc55382d64cacd047307d0e7",   # 上游软件包发布地址
