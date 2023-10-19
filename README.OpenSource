@@ -5,6 +5,6 @@
         "License File": "LICENSE",
         "Version Number": "233e7fe922a543e0bc55382d64cacd047307d0e7",
         "Upstream URL": "https://chromium.googlesource.com/external/github.com/googlevr/gvr-android-sdk.git@233e7fe922a543e0bc55382d64cacd047307d0e7",
-        "Description": "第三方软件gvr-android-sdk"
+        "Description": "第三方软件gvr-android-sdk,支持Daydream和Cardboard,提供了简单的API,可以在APP中插入Cardboard浏览器"
     }
 ]
